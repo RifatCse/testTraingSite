@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx --yes create-next-app@latest . --ts --tailwind --app --no-src-dir --no-eslint --import-alias \"@/*\" --use-npm --yes)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}\\\\n' http://localhost:3000/__TRACKED_VAR__)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}\\\\n' http://localhost:3001/__TRACKED_VAR__)"
+    ]
+  }
+}
